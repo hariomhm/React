@@ -1,0 +1,20 @@
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+
+/* -------------------------
+   Utility overrides
+-------------------------- */
+@layer utilities {
+  .text-textPrimary {
+    color: #1f2937;
+  }
+
+  .bg-bgPage {
+    background-color: #f9fafb;
+  }
+
+  .border-borderLight {
+    border-color: #e5e7eb;
+  }
+}
